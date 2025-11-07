@@ -1,0 +1,17 @@
+# pandas: data manipulation and analysis
+pandas>=1.5.0
+
+# matplotlib: plotting and visualization
+matplotlib>=3.7.0
+
+# sqlite3: included with Python standard library, no need to install
+# (for working with SQLite databases)
+
+# azure-storage-blob: upload files to Azure Blob Storage
+azure-storage-blob>=12.17.0
+
+# Optional: if using date parsing or additional utils in pandas
+python-dateutil>=2.8.2
+
+# Optional: for better handling of numeric and missing data
+numpy>=1.24.0
